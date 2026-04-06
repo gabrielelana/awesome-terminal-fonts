@@ -19,6 +19,7 @@ Referring to glyphs by codepints (eg. `\uf00c`) in your scripts or shell configu
 
 TLDR: don't refer to glyphs by codepoints (eg. `\uf00c`) but by name (eg. `$CODEPOINT_OF_AWESOME_CHECK`) to make your scripts and shell configurations resilient to future updates. To do that don't forget to copy font maps (`*.sh` files) in the `./build` directory in your home directory and to source them in your shell startup
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for terminal development workflow orchestration, automated font management, and multi-agent coordination. MIT licensed.
 ## Included Fonts
 In this repository you can find a bunch of fonts that I use as symbol fonts with the relative font maps
 * **Font Awesome 4.7.0**: `./fonts/fontawesome-regular.ttf`, for further informations and license see http://fortawesome.github.io/Font-Awesome
